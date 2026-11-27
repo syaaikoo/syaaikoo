@@ -1,0 +1,47 @@
+name: generate snake
+
+on:
+  # refresh daily at 03:00 UTC (10:00 WIB)
+  schedule:
+    - cron: "0 3 * * *"
+
+  # allow manual runs from the Actions tab
+  workflow_dispatch:
+
+  # refresh whenever main changes, except when the bot itself touches the SVGs
+  push:
+    branches: [main]
+    paths-ignore:
+      - "assets/github-snake*.svg"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: syaaikoo
+          outputs: |
+            dist/github-snake.svg?color_snake=%23E8A07C&color_dots=%23EDE4D0,%23DCE2C4,%23A5AF79,%23827148,%232E2616
+            dist/github-snake-dark.svg?color_snake=%23F6D2BD&color_dots=%233A3122,%235A4B2C,%23827148,%23E8A07C,%23F6D2BD
+
+      - name: Commit refreshed SVGs
+        run: |
+          mkdir -p assets
+          cp dist/github-snake.svg dist/github-snake-dark.svg assets/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-snake.svg assets/github-snake-dark.svg
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: refresh contribution snake [skip ci]"
+          git push
