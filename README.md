@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/intro-banner.jpg" alt="Introduction — Airaacheisyaa, a developer from Surabaya, Indonesia" width="100%" />
+  <img src="./assets/profile-banner.jpg" alt="Airaacheisyaa — frontend-minded developer from Surabaya, Indonesia" width="100%" />
 
   <h1>Airaacheisyaa</h1>
 
@@ -12,7 +12,7 @@
   </p>
 </div>
 
----
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%" /></p>
 
 ## About
 
@@ -71,6 +71,8 @@ I care about interfaces that explain themselves: clear hierarchy, honest copy, a
   <img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint" />
 </p>
 
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%" /></p>
+
 ## Featured project
 
 ### Tarik — a TikTok downloader without the noise
@@ -106,6 +108,8 @@ A focused landing page and installable PWA for saving TikTok content without wat
 - **Building** — Tarik: refining the download flows, the batch queue, and the offline experience.
 - **Sharpening** — motion that clarifies state changes, and accessible component patterns.
 - **Open to** — frontend work and open-source collaborations with small, focused teams.
+
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%" /></p>
 
 ## Connect
 
