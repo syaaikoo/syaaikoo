@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-banner.jpg" alt="Airaacheisyaa — frontend-minded developer from Surabaya, Indonesia" width="100%" />
+  <img src="./assets/profile-banner.jpg?v=2" alt="Airaacheisyaa — frontend-minded developer from Surabaya, Indonesia" width="100%" />
 
   <h1>Airaacheisyaa</h1>
 
