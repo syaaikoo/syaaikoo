@@ -103,6 +103,14 @@ A focused landing page and installable PWA for saving TikTok content without wat
   <img src="https://streak-stats.demolab.com?user=syaaikoo&amp;border_radius=16&amp;background=FFF7EA&amp;border=CFBF9A&amp;stroke=2E2616&amp;ring=E8A07C&amp;fire=E8A07C&amp;currStreakNum=2E2616&amp;currStreakLabel=2E2616&amp;sideNums=2E2616&amp;sideLabels=5A4B2C&amp;dates=5A4B2C&amp;disable_animations=true" alt="Contribution streak" height="160" />
 </div>
 
+## Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/github-snake.svg" />
+  <img src="./assets/github-snake.svg" alt="Contribution graph for syaaikoo, drawn as a snake eating the squares — refreshed daily" width="100%" />
+</picture>
+
 ## Currently
 
 - **Building** — Tarik: refining the download flows, the batch queue, and the offline experience.
